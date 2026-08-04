@@ -1,0 +1,42 @@
+COMPASS Sales E-Detailer Secure Central v6.2
+Verification Report
+Generated: 2026-08-03
+
+RESULT: PACKAGE-LEVEL CHECKS PASSED
+
+Completed checks
+1. PHP syntax validation passed for all PHP files using the available PHP CLI.
+2. Embedded application JavaScript passed Node.js syntax validation.
+3. The secured application contains server-side authentication, CSRF checks, secure session handling, account lockout, role checks, password reset, session invalidation, and centralized audit logging.
+4. The role model includes System Administrator, General Manager / Executive, Sales Manager, Team Leader, Account Executive, and Presenter.
+5. Account Executives are restricted to personal performance and personal client ownership. The team and quota administration route rejects non-management roles.
+6. Team Leaders can review assigned-team performance without receiving upward visibility into the Sales Manager's personal performance.
+7. Sales Managers can review the teams assigned to them. Executives and System Administrators have department-wide or system-wide scope.
+8. Sales hierarchy tables, memberships, central sales and collection quotas, and performance-review tables are included in the full schema and v6.2 migration.
+9. The performance API includes personal, assigned-team, managed-team, department, quota, collection, pipeline, activity, account, and receivable rollups.
+10. The hosted application includes the v6.1 multi-year business-unit quota, AE performance, client comparison, and account-health tools.
+11. Central quota loading and central quota updates are connected to the authenticated server workspace.
+12. Browser localStorage persistence was removed from the hosted application. Excel imports and aging-notification logs save through the central workspace API.
+13. Client ownership protection remains present. Management can review records within scope, while editing remains with the owner or System Administrator.
+14. Proposal and TNA management permissions support authorized management review and approval.
+15. The 216-record course catalogue remains included.
+16. PHP and USD remain separated in package, quota, sales, collection, forecast, and proposal calculations.
+17. Requested-slot billing remains present.
+18. Both sample DOCX packages passed ZIP integrity checks.
+19. The environment checker validates the v6.2 hierarchy and performance migration and all required central tables.
+20. Final ZIP integrity and SHA-256 checks are generated during packaging.
+
+Not executed in this build environment
+- Live MySQL or MariaDB schema import and transaction tests
+- Production HTTPS and reverse-proxy tests
+- Multi-device concurrency tests on COMPASS infrastructure
+- SMTP or external notification delivery tests
+- Production backup and disaster-recovery restoration
+- Full COMPASS UAT and reconciliation against official Finance records
+
+Required before production
+- Import the schema into a staging database.
+- Test every role using approved team and department assignments.
+- Reconcile quota, closed sales, collection, receivable, and client ownership records.
+- Validate course ownership, pricing, requirements, proposal clauses, bank details, and approvers.
+- Complete security review, HTTPS test, backup restoration, UAT, and management sign-off.

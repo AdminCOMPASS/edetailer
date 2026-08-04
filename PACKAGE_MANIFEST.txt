@@ -1,0 +1,60 @@
+COMPASS Sales E-Detailer Secure Central v6.2
+Package Manifest
+Generated: 2026-08-03
+
+SHA-256                                  Size (bytes)  File
+86e9f764c184c8d82318796678db0e0897b8e95a94676de977d374136be5f0b4         434  .env.example
+5a0762138e681ffeba42391e43719cd7878de50c18870962d4563f3959e1a69c          52  .gitignore
+2b4554546ceb28b298fdb9621476d8f47981c54330e70e850f21b2be88da8784        1202  CHANGELOG.md
+739f295a88587db06d967221af368ab23007018015de210a23ed4b4def9cd7bc        2367  DEPLOYMENT_CHECKLIST.md
+f672d3988a886709cf36979bcaaae544cc592f9121d9f37ba011fe81a5bb6cf6         619  Dockerfile
+963a0caec45717679abd0803bfb0026dfc8286e2601960039bcc6df06bde7145        5315  README.md
+d815827a4add1926b3747945bcd6a9be910e77414560001f1f8632c5b7462ed1        3278  TEST_REPORT.txt
+d379a02d38d04707c269bf7c3e530fbe06a6758f40ba6c5947898e5f7838a950       32134  app/api.php
+b63006700d62e8f435357d7cb0b02bf7ab875847e9b9143b058b1cd883b7bb19       16932  app/bootstrap.php
+5b0ecc26999bbf15cbbc083f79f5e3d79c31d5b7edafb003830e7a5463c5e72e        7161  app/hierarchy.php
+29b9f4acccaa17ad648e5ac69afa10925fc44430a90e597cdbd6a063f938afe2       28964  app/performance_api.php
+79290054f7f55a600d033c46eaee2844c40d68530762f6cabe70b7ffac4ccac1       12909  app/proposal_api.php
+421dfe171c85d89789be7aad904317adb24b92b406b16e0f846e268c3052b7a0       13253  app/proposal_defaults.php
+9741e919839fc27556d1e7d671f2c387af6ccdbbc6af3a79d2480ac137b98f7a       38264  app/proposal_docx.php
+fb15aa36f1501ad1168d654a99f2dc1d76ee1bcabab3d1157d582681df92a35a       28468  app/proposal_helpers.php
+1ace8cd9a1e0187b07293e922346284c8267f9b038650689e5e2ee87b3b1ca6b        8748  app/tna_api.php
+515c202977f05c969a49bc2429f914e5cc19b8d59042e9ee736e3d57857983f7       58975  app/views/admin.php
+e4af88a81d7c4f887eb085f04fd430a721eb2266f819ada90e4f50812ef62732     1454112  app/views/app.php
+7f2cd15ca2ac28d9eecc4aefb4a13367d03d7ee26d978300d26f11cc7bf0437a       49182  app/views/change-password.php
+59152160b77855ba1a93d7603d43aff4a78423278b4fa91a942ae4f09dec838b       12124  app/views/hierarchy.php
+03825eae3c402d2c9d33ea5d5bca0c0709742828352b4c35a6673e34ad065eac       50673  app/views/login.php
+6facec7a6b5b027573988706b4d62cc1ff90f267ddd488c309667d3a77c35703       14122  app/views/performance.php
+0b052fec321cdbad885dce6e655625e489fd01f0f6856d615a0965b96025f71f       32529  app/views/proposal-editor.php
+0945fa0903a4a5bac600f6193e0f4a54c0de6b4ffd12ae81a71307f4601fb543        9691  app/views/proposals.php
+e1c539ffde002729d1a8694365b917ba36faec6962c3359b524408580d72c830       55304  app/views/records.php
+27f176998c5eb71d4c31bebc6b93ee674f76b2b43932688ecba17ce31f91c95b        3879  app/views/tnas.php
+a8b5ab08fa47ac93e9e03070ac47170ecc600f634169cbd6a391fbf03ec72b09        3323  bin/check_environment.php
+5ffe33a42afc98aa3d34579c63e101d79f07d977af0c9652c2093a31d69bcfa0        1744  bin/create_admin.php
+13b78669a09530d4c900d7e762d8baf15ad800320dec7e4d2c60847d10c26438        3678  bin/install.php
+c85bc21f92d4d2e2e286a6065689954d5eab295864f70eb6f387a4158bc257fd        1562  config/config.example.php
+a3973cdb744f6337d3f85c09501120d41cb2776a4f49000941187a74ac2f38c8      240360  data/course_catalog.json
+5e5f15df50a8f7a82108cd102179c7d2f7ce90c904bc4d46c10811704d6fffab       16493  database/compass_edetailer_schema.sql
+fa5ebc5ae9ae1ab83147f751e95d92165bf5fe41c0204adbbbc0805703af0cf5         418  database/create_database_and_user.example.sql
+62ff489bede39198dc34eca7c5c6f8bc83c51a2979d13cb91a8ee084cead6e9e        3073  database/migrations/5.5.0_secure_proposals.sql
+d08756fc08167d99207b6dd7c441195d18d11ab4067d9d5d472d54fa86596d0b        2475  database/migrations/5.9.0_central_adaptive_tna.sql
+18474923c5f1260f9e1867c370619c4a1c5dbfa67b2bbd985d2549e1d4ff1866        4487  database/migrations/6.2.0_sales_hierarchy_performance.sql
+4afffe550fd95724c6d9838a7fa8dfc10bd6debd0b691f2f1a234ef2179fe7f7         399  docker/apache-vhost.conf
+06649634a39b9ec669c6a51a1d92424fd42a94274a3b3546f5ccd52052b2f86e         458  docker/nginx-site.conf
+ad7e169305efd8eebe36f4353bbee617bfd0725c011813095e710f2f369fa4a1         968  docker-compose.yml
+94628f34512dfc96fba682b7932e99cedc3eba4cbd0dbbd152658794f2355358         738  docs/ADAPTIVE_TNA_MODULE.md
+47770e951f82f46b210aa1d15adfd9188e1fbd23da1eae979f6eb784b1fbfff6        4149  docs/API.md
+cb7d42b907ded4985e5db42bf864b6b17a3746fe587fe80c9cc6a8cd39ee5a1c        4369  docs/DATABASE.md
+148bdedb8486545341f5e09379a563563308ed461db3c203c21b8dde35254402        2172  docs/DEPLOYMENT.md
+77cf86b1ad700bacc720fce356a689839c643702e9004638d68e471996b16474        4243  docs/LOCAL_PROGRAMMER_HANDOFF.md
+42a13a7232baa749b33063c55b1cec2f41f330653fc0f43926866a45f2fe293e        1616  docs/PERFORMANCE_MANAGEMENT.md
+525d75a198ec7851e952bcc4a33edb1649d69705f2f9395bf029df607e93f17b        2313  docs/ROLE_HIERARCHY.md
+93f2780a128109c0d324af474ac2299bc67d13342654bb433ebd3bf6df778532        1589  docs/ROLE_PERMISSION_MATRIX.md
+ae79a8d7cc16b8d58a0a6d4f1c5cd0627fd1eb814cdf16fa972a733a91e1c9e5        2517  docs/SECURITY.md
+f6e10185b01e7e34378ff738de20f268a3fed407e716d9cd127513e6ff08fee9        2064  docs/SERVICE_PROPOSAL_MODULE.md
+e560afe41f82e999257fcc34527caba909675d598c13c25718b30ccf5149285e       34886  docs/samples/COMPASS_Facility_Rental_Agreement_v6_2_SAMPLE.docx
+c218524f6846dad4ee55b112de0c8c28ffc055f415b3e38f5608e6cc15a5d64d       34984  docs/samples/COMPASS_Training_Service_Proposal_v6_2_SAMPLE.docx
+413e8e2961dd2a9a21178f3fe9931385ebe68e1f17630659e13f70f327201ae3         296  public/.htaccess
+8c20e64cc22029e510efecddceb36dd7eec78658f3fabdaa1ae9b4392a6400ce       23902  public/assets/compass-proposal-header.png
+4af2df86d21b0456a5c772f0f82016e2af0d2fd4de339e3586d07c35e9bb08a3        7139  public/index.php
+331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1          26  public/robots.txt
